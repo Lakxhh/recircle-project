@@ -1,0 +1,105 @@
+.recycle-page {
+  padding: 2rem 1.5rem;
+}
+
+.recycle-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.recycle-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+}
+
+.recycle-form {
+  padding: 2.5rem;
+}
+
+.upload-hint {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-top: 0.5rem;
+}
+
+.recycle-info {
+  position: sticky;
+  top: 6rem;
+  height: fit-content;
+}
+
+.info-card {
+  padding: 2rem;
+  background-color: var(--primary-light);
+  border: 1px solid var(--primary);
+}
+
+.info-card h3 {
+  margin-bottom: 1.5rem;
+  color: var(--primary-dark);
+}
+
+.steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-left: 0;
+  list-style: none;
+}
+
+.steps-list li strong {
+  display: block;
+  color: var(--secondary);
+  font-size: 1.05rem;
+  margin-bottom: 0.25rem;
+}
+
+.steps-list li p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .recycle-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.buyers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.buyer-card {
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.buyer-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+  box-shadow: var(--shadow-md);
+}
+
+.buyer-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.buyer-price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}

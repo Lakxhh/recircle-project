@@ -1,0 +1,14 @@
+.auth-page {
+  min-height: calc(100vh - 200px);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 3rem 2rem;
+  margin: 4rem 0;
+}
+
+.auth-form .form-group {
+  margin-bottom: 1.5rem;
+}
